@@ -261,6 +261,7 @@ Reusable runtimes and frameworks. Complete servers are listed under Programs, in
 - [num-bigint-rattle](https://github.com/jiayaoqijia/num-bigint-rattle) - Integers of any size with the interface of the Rust crate, proved to compute what the mathematics says. Not constant time.
 - [rattle-roaringbitmap](https://github.com/OnlyMyRailgun/rattle-roaringbitmap) - Roaring bitmaps of 32-bit integers with AVX2 set operations. The conversions between arrays and bitmaps are proved to keep every member.
 - [rattle-ode](https://github.com/vicgalle/rattle-ode) - Solvers for ordinary differential equations, with proofs of how far the computed answer can be from the true one, floating-point error included.
+- [rattle-dataframe](https://github.com/alexvresearch/rattle-dataframe) - DataFrames with CSV, JSON Lines, Arrow IPC and Parquet I/O, lazy queries, joins and time windows. Selected operations (`left_join`, `group_sum`, rolling windows, cursor reads) are proved in AnTT; codecs, lazy execution and examples build without proofs.
 
 ## Programs
 
