@@ -261,6 +261,7 @@ Reusable runtimes and frameworks. Complete servers are listed under Programs, in
 - [num-bigint-rattle](https://github.com/jiayaoqijia/num-bigint-rattle) - Integers of any size with the interface of the Rust crate, proved to compute what the mathematics says. Not constant time.
 - [rattle-roaringbitmap](https://github.com/OnlyMyRailgun/rattle-roaringbitmap) - Roaring bitmaps of 32-bit integers with AVX2 set operations. The conversions between arrays and bitmaps are proved to keep every member.
 - [rattle-ode](https://github.com/vicgalle/rattle-ode) - Solvers for ordinary differential equations, with proofs of how far the computed answer can be from the true one, floating-point error included.
+- [rattle-machine-learning](https://github.com/alexvresearch/rattle-machine-learning) - Classical machine learning with linear models, ridge, k-NN, trees, random forests, k-means, pipelines and persistence. AnTT checks 23 postconditions in the `holdout` index sub-crate; the public `learning` target builds without proofs (`proved = False`).
 
 ## Programs
 
