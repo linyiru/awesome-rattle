@@ -167,6 +167,7 @@ Upstream ships no binaries, and estimates four to six hours for a bootstrap on 1
 - [hiss](https://github.com/mikamika06/hiss) - A cargo-like build tool with `build`, `run`, `prove` and `test` that runs the compiler's own steps without Bazel.
 - [rattle-pm](https://github.com/Zdgsd/rattle-pm) - A prototype package manager in which a package is a tagged Git repository and the lockfile pins revision and content hash.
 - [maraca](https://maraca.dev/) - Unofficial package manager, build driver, and source registry for Rattle crates, programs, and AnTT libraries, with `Seed.toml` manifests, `Seed.lock` pinning, and a native build, prove, and test runner that works against any local Rattle checkout without Bazel ([source](https://github.com/apenugon/maraca)).
+- [Rewrite Everything](https://rewriteeverything.org/) - Open coordination board tracking formally verified Rattle rewrites of critical libraries and subsystems with per-target verification layer contracts and claim leases.
 - [rattle-harness](https://github.com/pandalee99/rattle-harness) - Runs one test by name, reruns only the failures, and checks a library's proofs on their own, in a Bazel project.
 - [rattle-scales](https://github.com/adamm285-dev/rattle-scales) - A package manager without Bazel, with a build planner and an auditor of specifications. Work in progress.
 
