@@ -274,6 +274,7 @@ According to their READMEs, the projects in the first four groups build with Rat
 - [QEDB](https://github.com/relationalproof/qedb) - An alpha SQL database with a B+ tree, snapshot isolation and a write-ahead log, with machine-checked contracts for selected parts of the engine. Supports one table with two integer columns so far.
 - [RattleSQL](https://rattlesql.dev/) - A SQLite-compatible database being built from scratch in Rattle. The current engine is read-only, with a machine-checked proof of its variable-length integer decoder ([source](https://github.com/RattleSQL/RattleSQL)).
 - [JomoDB_rattle](https://github.com/ryogrid/JomoDB_rattle) - An embedded key-value store with a B-link tree, transactions and a write-ahead log, ported from C++ with contracts. Its default build skips the proofs.
+- [LemmaDB](https://lemmadb.com) - A research preview of a small database that speaks PostgreSQL's protocol and part of its SQL. AnTT accepts theorems about the design of its engine, including crash recovery and snapshots. The engine's code is not yet built by Rattle's compiler; it runs as generated Rust and is tested ([source](https://github.com/reachjalil/lemmadb)).
 
 ### Virtual machines and compilers
 
