@@ -169,6 +169,7 @@ Upstream ships no binaries, and estimates four to six hours for a bootstrap on 1
 - [maraca](https://maraca.dev/) - Unofficial package manager, build driver, and source registry for Rattle crates, programs, and AnTT libraries, with `Seed.toml` manifests, `Seed.lock` pinning, and a native build, prove, and test runner that works against any local Rattle checkout without Bazel ([source](https://github.com/apenugon/maraca)).
 - [rattle-harness](https://github.com/pandalee99/rattle-harness) - Runs one test by name, reruns only the failures, and checks a library's proofs on their own, in a Bazel project.
 - [rattle-scales](https://github.com/adamm285-dev/rattle-scales) - A package manager without Bazel, with a build planner and an auditor of specifications. Work in progress.
+- [cargo-rattle](https://github.com/cB-Sigma/cargo-rattle) - A Cargo subcommand that checks a Rattle library's proofs, builds it and the crates below it into a shared object, and writes Rust bindings for its exports. Its example proves upstream's zlib and calls it from Rust. Run only against rattleup's prebuilt compiler, and no theorem covers the Rust caller.
 
 ### Review and auditing
 
