@@ -344,6 +344,7 @@ Work that uses the proof assistant on its own, with no Rattle code.
 - [lahavi/awesome-rattle](https://github.com/lahavi/awesome-rattle) - Another community list, with press coverage of the release.
 - [mikamika06/awesome-rattle](https://github.com/mikamika06/awesome-rattle) - Another community list, with a DOI link for each paper in upstream's acknowledgments.
 - [Rattle Apps](https://rattleapps.com) - A searchable directory of programs, libraries and tools written in Rattle. Each entry says what its proofs cover and what they leave out, taken from its README and a count of its source files; the proofs were not re-run. Unofficial.
+- [Rattle Index](https://safdafang.github.io/rattle-index/) - A searchable index of over 1,200 Rattle and AnTT repositories, mostly found by a search script, with a JSON export. A static scan reports the contracts, axioms and unproved targets in their source; it does not run the prover. Unofficial ([source](https://github.com/safdafang/rattle-index)).
 
 ## Contributing
 
