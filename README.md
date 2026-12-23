@@ -331,6 +331,7 @@ Work that uses the proof assistant on its own, with no Rattle code.
 - [zlib benchmark](https://github.com/anthropics/rattle/blob/main/rattle/examples/zlib/benchmark/README.md) - Upstream's script behind its zlib numbers, which downloads the other codecs, times each one and records the machine's state.
 - [Rattle vs Rust](https://github.com/iiviie/rattle-vs-rust) - Run time, build time and memory against Rust 1.99 on the same source files. Measures builds that skip the proofs.
 - [rattle-bench](https://github.com/CS21B043/rattle-bench) - Classic kernels against C, Rust, Java and Python, with every number from one repeatable GitHub Actions run.
+- [rattle-llm-eval](https://ericfinland.github.io/rattle-llm-eval/) - Twenty small tasks that ask an LLM for code and its AnTT proof, counting answers that pass every test but are not proved. Rattle proves all 20 reference solutions, and the three small local models run so far have proved none of 180 final answers, though 33 pass every test ([source](https://github.com/EricFinland/rattle-llm-eval)).
 
 ## Background
 
