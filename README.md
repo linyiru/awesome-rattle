@@ -306,6 +306,7 @@ According to their READMEs, the projects in the first four groups build with Rat
 - [opentick](https://github.com/RitOnchain/opentick) - A self-hosted charting terminal for markets in one binary, in the Rust dialect.
 - [RattleOS](https://github.com/johnmai-dev/RattleOS) - An x86-64 operating system that boots in QEMU. Mostly in the Rust dialect, with no contracts.
 - [rex](https://github.com/iritur/rex) - An operating system rewritten from the F operating system, whose build refuses `proved = False` outside a trusted base.
+- [merm](https://github.com/apenugon/merm) - Renders Mermaid flowcharts and diagrams directly to SVG without Node.js or Chromium, producing a static x86-64 Linux binary. Built with Rattle; `merm_core` proves memory safety, layout bounds and XSS-free XML escaping with 0 axioms and 0 proof holes, while CLI I/O is unconfined.
 
 ### Rust-dialect ports awaiting a Rattle build
 
