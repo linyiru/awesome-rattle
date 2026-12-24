@@ -292,6 +292,7 @@ According to their READMEs, the projects in the first four groups build with Rat
 - [rattledex](https://github.com/Decryptu/rattledex) - A terminal Pokémon sprite viewer ported from Zig and Go versions to compare the languages, built as a proved program.
 - [Rattle to WebAssembly](https://github.com/justbecauselabs/rattle-wasm) - Eight modules of upstream's ray tracer translated through Rust to WebAssembly, with browser demos and a benchmark.
 - [Bob](https://github.com/Bndrwe/bob) - 3D modeling, lighting and path tracing driven by scripts that agents write. The release build skips the proofs; a second build proves the operations safe and its kernel's contracts.
+- [RattlDOOM](https://github.com/SuarezPM/RattlDOOM) - The single-player game of Doom. The build is proved: no panics or undefined behaviour for any level, and twelve rules of the game. That it plays like Chocolate Doom is tested, not proved.
 
 ### Applications and experiments
 
