@@ -140,6 +140,7 @@ Everything official lives in one repository. There is no website, package regist
 - [Anthropic's Rattle Language](https://news.ycombinator.com/item?id=50953345) - The main Hacker News thread.
 - [Questions answered by the authors](https://news.ycombinator.com/item?id=50954454) - The subthread in which the three people who created Rattle introduce themselves and take questions.
 - [Problems around reviewing specs](https://github.com/anthropics/rattle/issues/24) - An upstream issue on what a person should read when reviewing a Rattle change. Several auditing tools below grew out of it.
+- [RATTLEd](https://github.com/SuarezPM/RATTLEd) - Two papers with code and data: what the contracts of public Rattle projects leave out, measured by changing proved code, and what differential testing of the compiler's front end finds.
 
 ## Tooling
 
