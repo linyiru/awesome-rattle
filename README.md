@@ -169,6 +169,7 @@ Upstream ships no binaries, and estimates four to six hours for a bootstrap on 1
 - [maraca](https://maraca.dev/) - Unofficial package manager, build driver, and source registry for Rattle crates, programs, and AnTT libraries, with `Seed.toml` manifests, `Seed.lock` pinning, and a native build, prove, and test runner that works against any local Rattle checkout without Bazel ([source](https://github.com/apenugon/maraca)).
 - [rattle-harness](https://github.com/pandalee99/rattle-harness) - Runs one test by name, reruns only the failures, and checks a library's proofs on their own, in a Bazel project.
 - [rattle-scales](https://github.com/adamm285-dev/rattle-scales) - A package manager without Bazel, with a build planner and an auditor of specifications. Work in progress.
+- [RattleStack](https://rattle-stack.github.io/registry/) - A package directory and Python command-line tool that pins a library release by digest through Bazel and shows which contracts change before an upgrade. The tool compiles nothing. Its eleven Core libraries are proved in GitHub Actions on a community prebuilt toolchain. ([source](https://github.com/rattle-stack/tools))
 
 ### Review and auditing
 
