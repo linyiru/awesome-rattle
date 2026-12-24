@@ -306,6 +306,7 @@ According to their READMEs, the projects in the first four groups build with Rat
 - [opentick](https://github.com/RitOnchain/opentick) - A self-hosted charting terminal for markets in one binary, in the Rust dialect.
 - [RattleOS](https://github.com/johnmai-dev/RattleOS) - An x86-64 operating system that boots in QEMU. Mostly in the Rust dialect, with no contracts.
 - [rex](https://github.com/iritur/rex) - An operating system rewritten from the F operating system, whose build refuses `proved = False` outside a trusted base.
+- [markitdown-rattle](https://github.com/apenugon/markitdown-rattle) - Converts DOCX, XLSX, PPTX, HTML, CSV, TSV, JSON and PDF files to Markdown in a single static x86-64 Linux binary with its own ZIP and DEFLATE decoder. Built with Rattle; the core crate (`markitdown_rattle_core`) proves memory safety, zip-bomb bounds and XXE rejection with 0 axioms and 0 proof holes, while CLI file I/O is unconfined.
 
 ### Rust-dialect ports awaiting a Rattle build
 
