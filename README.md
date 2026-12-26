@@ -344,6 +344,7 @@ Work that uses the proof assistant on its own, with no Rattle code.
 - [lahavi/awesome-rattle](https://github.com/lahavi/awesome-rattle) - Another community list, with press coverage of the release.
 - [mikamika06/awesome-rattle](https://github.com/mikamika06/awesome-rattle) - Another community list, with a DOI link for each paper in upstream's acknowledgments.
 - [Rattle Apps](https://rattleapps.com) - A searchable directory of programs, libraries and tools written in Rattle. Each entry says what its proofs cover and what they leave out, taken from its README and a count of its source files; the proofs were not re-run. Unofficial.
+- [made with rattle](https://madewithrattle.com/) - A catalogue of Rattle programs and proofs, from upstream's examples to community projects. Each page quotes a contract from source where one was found and says how far the proof reaches; steps that were not checked are marked so. The site does not rebuild or re-prove anything.
 
 ## Contributing
 
