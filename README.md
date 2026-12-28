@@ -175,6 +175,7 @@ Upstream ships no binaries, and estimates four to six hours for a bootstrap on 1
 A proof shows that code meets its contract, not that the contract asks for the right thing. These tools help with what is left to read.
 
 - [rattle-audit](https://github.com/dhruvildarji/rattle-audit) - Lists the contracts and definitions a person still has to review, flags contracts that may say less than they seem to, and includes a mutation tester.
+- [contract-mutate-rt](https://github.com/Zdgsd/rattle-pm/tree/main/contract-mutate-rt) - Mutation testing for contracts: weakens each clause, asks the prover which mutants it rejects, and names the survivors as clauses that never pinned behaviour down.
 - [rattle-contract-review](https://github.com/TheTradoor/rattle-contract-review) - Shows which contract clauses changed between commits, following Git symlinks. The scanner is itself written in Rattle.
 - [codeql-rattle](https://github.com/flisk-sh/codeql-rattle) - Lexer-based checks of `.rt` and Bazel files that report to GitHub code scanning through SARIF. It does not use CodeQL.
 - [rattle-specgap](https://github.com/Mukkandi-Sridhar/rattle-specgap) - Differential fuzzing of AnTT's fast kernel against its proved kernel, and fuzzing of the grammar specification for gaps between text and intent.
