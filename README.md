@@ -306,6 +306,7 @@ According to their READMEs, the projects in the first four groups build with Rat
 - [opentick](https://github.com/RitOnchain/opentick) - A self-hosted charting terminal for markets in one binary, in the Rust dialect.
 - [RattleOS](https://github.com/johnmai-dev/RattleOS) - An x86-64 operating system that boots in QEMU. Mostly in the Rust dialect, with no contracts.
 - [rex](https://github.com/iritur/rex) - An operating system rewritten from the F operating system, whose build refuses `proved = False` outside a trusted base.
+- [Clamp](https://github.com/mansoor-mamnoon/clamp) - An extractor for untrusted zip, tar and gzip files, built and proved with preview 4. Contracts cover path containment, link targets and the size limit; name clashes and the command line are tested.
 
 ### Rust-dialect ports awaiting a Rattle build
 
